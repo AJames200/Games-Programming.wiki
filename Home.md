@@ -17,3 +17,9 @@ ___
 * - anti-spam
 * - movement
 * - 2.5D
+___
+  
+  
+23/02/2015  
+opened and drew sprites onto the program.  
+![](http://i.imgur.com/1yoUa9V.png)
