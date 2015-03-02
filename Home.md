@@ -23,3 +23,11 @@ ___
 23/02/2015  
 opened and drew sprites onto the program.  
 ![](http://i.imgur.com/1yoUa9V.png)
+  ___
+  
+  
+  
+02/03/2015  
+Rotated sprites and added text.  
+![](http://i.imgur.com/PAN02Jy.png)  
+___
