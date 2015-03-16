@@ -31,3 +31,9 @@ opened and drew sprites onto the program.
 Rotated sprites and added text.  
 ![](http://i.imgur.com/PAN02Jy.png)  
 ___
+
+
+  
+16/03/2015  
+made a test level, hit boxes.  
+![](http://i.imgur.com/5TIgWnz.png)
