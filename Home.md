@@ -37,3 +37,10 @@ ___
 16/03/2015  
 made a test level, hit boxes.  
 ![](http://i.imgur.com/5TIgWnz.png)
+
+___
+  
+  
+19/04/2015
+added the player and gravity  
+![](http://i.imgur.com/rnVL5Hl.png)  ![](http://i.imgur.com/AA8zc4Y.png)
