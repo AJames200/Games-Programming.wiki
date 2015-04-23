@@ -44,3 +44,8 @@ ___
 19/04/2015
 added the player and gravity  
 ![](http://i.imgur.com/rnVL5Hl.png)  ![](http://i.imgur.com/AA8zc4Y.png)
+___
+
+21/04/2015
+Added 
+hit boxes, enemies,AI, menus And restart and player control.
